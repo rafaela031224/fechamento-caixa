@@ -30,5 +30,5 @@ uso no dia a dia de comércios.
 -   **Estilização Responsiva:** aplicação de CSS para garantir boa
     visualização em diferentes dispositivos.
 
- - **  Projeto em Python para registrar fechamentos de caixas, detalhando POS, PDV, notas e moedas.
-Ver projeto no Replit
+**Sistema de Fechamento de Caixa** – Projeto em Python para registrar fechamentos de caixas, detalhando POS, PDV, notas e moedas.  
+  [Ver projeto no Replit](https://replit.com/@rafaelaolivei26/CashClose#.replit)  
