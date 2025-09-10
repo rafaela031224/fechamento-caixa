@@ -29,3 +29,6 @@ uso no dia a dia de comércios.
     "Caixa Negativo" ou "Caixa Fechado com Sucesso";\
 -   **Estilização Responsiva:** aplicação de CSS para garantir boa
     visualização em diferentes dispositivos.
+
+ - **  Projeto em Python para registrar fechamentos de caixas, detalhando POS, PDV, notas e moedas.
+Ver projeto no Replit
